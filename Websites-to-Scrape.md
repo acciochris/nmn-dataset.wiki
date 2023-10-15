@@ -1,1 +1,2 @@
 - https://www.example.com
+- http://m.faxingm.com/index.html
